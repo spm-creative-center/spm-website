@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice"><rect width="800" height="1000" fill="#292329"/>
-<polygon points="0,0 520,0 240,1000 0,1000" fill="#F4EDE7" opacity=".06"/>
-<g stroke="#B98A75" stroke-width="12" fill="none" stroke-linecap="round"><path d="M110,230 v-110 h110"/><path d="M690,230 v-110 h-110"/><path d="M110,770 v110 h110"/><path d="M690,770 v110 h-110"/></g>
-<circle cx="400" cy="500" r="190" fill="#762E3D"/><circle cx="400" cy="500" r="130" fill="#292329" stroke="#F4EDE7" stroke-width="8"/><circle cx="400" cy="500" r="70" fill="#416192"/><circle cx="372" cy="470" r="20" fill="#F4EDE7" opacity=".8"/>
-<circle cx="640" cy="200" r="16" fill="#B98A75"/>
-</svg>
