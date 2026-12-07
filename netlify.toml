@@ -1,0 +1,5 @@
+# Static HTML/CSS/JS site (no framework, no package manager, no build step).
+# The site lives in the spm-website-final/ subfolder, so publish that folder as-is.
+[build]
+  command = ""
+  publish = "spm-website-final"
